@@ -26,7 +26,7 @@ git init -q && git add -A && git commit -q -m "init"
 npm install
 cp .env.example .env.local
 # editar:
-#   NEXT_PUBLIC_AUTH_URL=https://api.lyxai.com.br
+#   NEXT_PUBLIC_AUTH_URL=https://api.hubtecnologia.com
 #   NEXT_PUBLIC_SUPABASE_URL=https://bi.seu-servidor.com.br
 #   NEXT_PUBLIC_SUPABASE_ANON_KEY=<anon key BI>
 

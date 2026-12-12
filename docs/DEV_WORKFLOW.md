@@ -69,7 +69,7 @@ Convenção de nome: `feat/...`, `fix/...`, `refactor/...`, `docs/...`, `chore/.
 
 ### Passo 2 — Suba o ambiente local
 
-Pré-requisitos: monolito rodando localmente em `:3000` (auth API) **OU** apontar `NEXT_PUBLIC_AUTH_URL` pra `https://api.lyxai.com.br`. Setup completo no `README.md`.
+Pré-requisitos: monolito rodando localmente em `:3000` (auth API) **OU** apontar `NEXT_PUBLIC_AUTH_URL` pra `https://api.hubtecnologia.com`. Setup completo no `README.md`.
 
 ```bash
 cp .env.example .env.local
@@ -161,7 +161,7 @@ Esse PR também precisa **1 approve + CI verde**. Geralmente é uma PR maior —
 
 Push em main (após o merge) triggera Dokploy: pull do código, build da imagem Docker (Next standalone), troca container. Tempo típico: ~3-5min.
 
-Não tem migration de banco neste repo. O front consome `api.lyxai.com.br` (auth — monolito) e Supabase (dados analíticos via PostgREST).
+Não tem migration de banco neste repo. O front consome `api.hubtecnologia.com` (auth — monolito) e Supabase (dados analíticos via PostgREST).
 
 ---
 
@@ -222,7 +222,7 @@ describe('meuHelper', () => {
 ## FAQ
 
 **P: Por que precisa do monolito rodando em local?**
-R: Auth (Better Auth) vive no monolito. O BI delega login/sessão/membership pra ele. Sem monolito local você pode apontar `NEXT_PUBLIC_AUTH_URL` pra `https://api.lyxai.com.br` e usar usuário dev real.
+R: Auth (Better Auth) vive no monolito. O BI delega login/sessão/membership pra ele. Sem monolito local você pode apontar `NEXT_PUBLIC_AUTH_URL` pra `https://api.hubtecnologia.com` e usar usuário dev real.
 
 **P: Tem migration nesse repo?**
 R: Não. Banco analítico (Supabase self-host) é gerenciado fora deste repo. Auth + users moram no monolito.
