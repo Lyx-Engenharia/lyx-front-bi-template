@@ -11,7 +11,7 @@
 Stack:
 
 - **Next.js 16** + **React 19** + **TypeScript** strict
-- **Better Auth** client (cookie cross-subdomain `.lyxai.com.br`) — login delegado ao monolito Lyx
+- **Better Auth** client (cookie cross-subdomain `.hubtecnologia.com`) — login delegado ao monolito Lyx
 - **Supabase** (`@supabase/ssr` + `@supabase/supabase-js`) — fonte de dados analíticos (read-only via PostgREST + RLS)
 - **TanStack React Query** pra hooks de fetch
 - **Radix UI** primitives + convenções shadcn/ui
@@ -34,7 +34,7 @@ git clone <repo>
 cd lyx-front-bi-template
 cp .env.example .env.local
 # editar:
-#   NEXT_PUBLIC_AUTH_URL=https://api.lyxai.com.br (ou http://localhost:3000)
+#   NEXT_PUBLIC_AUTH_URL=https://api.hubtecnologia.com (ou http://localhost:3000)
 #   NEXT_PUBLIC_SUPABASE_URL=https://bi.seu-servidor.com.br
 #   NEXT_PUBLIC_SUPABASE_ANON_KEY=<anon key BI>
 npm install
